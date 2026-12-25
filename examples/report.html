@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'">
+<title>Сравнение цен поставщика</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f4f6f8;color:#1b3542;font:15px/1.45 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1170px;margin:auto;padding:42px 28px}
+header{border-top:5px solid #168477;padding-top:21px}
+h1,h2,p{margin:0}
+h1{font-size:clamp(26px,3.2vw,39px);line-height:1.2;letter-spacing:-.04em}
+h2{font-size:21px;letter-spacing:-.02em;margin:30px 0 12px}
+p{margin-top:8px;color:#546879;font-size:14px}
+dl{display:grid;grid-template-columns:repeat(6,1fr);background:#143949;color:#f6fcff;border-radius:13px;padding:20px 0;margin:25px 0}
+dl div{padding:0 19px;border-left:1px solid #44606e}
+dl div:first-child{border:0}
+dt{font-size:13px;color:#d3e2ec}
+dd{margin:4px 0 0;font-size:30px;font-weight:650;line-height:1.2}
+dl div:first-child dd{color:#8ce1c8}
+.box{overflow-x:auto;border:1px solid #d8e3ea;border-radius:12px;background:white}
+table{border-collapse:collapse;width:100%;font-size:14px;white-space:nowrap}
+th,td{padding:12px 16px;text-align:left}
+th{background:#e6eef3;color:#385467;font-size:13px;font-weight:600}
+td{border-top:1px solid #e8eef2}
+td:first-child{font:13px ui-monospace,monospace;color:#435f71}
+td:nth-child(-n+2),.issues td:nth-child(n+5){white-space:normal;overflow-wrap:anywhere;min-width:95px;max-width:350px}
+td:nth-child(2){min-width:195px}
+tr:hover td{background:#f1f8fa}
+.prices :is(td,th):nth-child(n+3):not(:last-child),.issues :is(td,th):nth-child(4){text-align:right}
+span{display:inline-block;padding:3px 10px;border-radius:6px;background:#eef2f6;color:#536373;font-size:13px;font-weight:550}
+.up{color:#993613;background:#ffeadf}
+.down{color:#01604c;background:#ddf6ec}
+.added{color:#21599d;background:#e6f1ff}
+.removed{color:#654297;background:#f1eafa}
+.issues td:last-child{color:#864718;background:#fff5e2}
+@media(max-width:900px){dl{grid-template-columns:repeat(3,1fr);row-gap:20px}dl div:nth-child(4){border:0}}
+@media(max-width:550px){main{padding:24px 12px}dl{grid-template-columns:1fr 1fr}dl div{border:0}th,td{padding:10px}}
+@media print{body{background:white}main{padding:0}table,th,td{font-size:10px;padding:5px}tr{break-inside:avoid}
+dl,dt,dl div:first-child dd{color:black}dl{grid-template-columns:repeat(6,1fr)}dl div{padding:0 6px}.box{overflow:visible}}
+</style>
+</head>
+<body><main>
+<header><h1>Сравнение цен поставщика</h1>
+<p>Сводка по артикулам. Позиции, требующие проверки, показаны отдельно.</p></header>
+<dl><div><dt>В отчёте</dt><dd>8</dd></div><div><dt>Подорожали</dt><dd>2</dd></div><div><dt>Подешевели</dt><dd>2</dd></div><div><dt>Без изменений</dt><dd>2</dd></div><div><dt>Добавлены</dt><dd>1</dd></div><div><dt>Убраны</dt><dd>1</dd></div></dl>
+<section><h2>Цены по артикулам</h2><div class="box"><table class="prices"><thead><tr><th scope="col">Артикул</th><th scope="col">Наименование</th><th scope="col">Было, ₽</th><th scope="col">Стало, ₽</th><th scope="col">Разница, ₽</th><th scope="col">Изменение</th><th scope="col">Статус</th></tr></thead><tbody><tr><td>00101</td><td>Чайник стальной, 1,7 л</td><td>1 250,50</td><td>1 310,50</td><td>+60,00</td><td>+4,80 %</td><td><span class="up">Подорожал</span></td></tr><tr><td>00102</td><td>Кофейник, 800 мл</td><td>850,00</td><td>765,00</td><td>-85,00</td><td>-10,00 %</td><td><span class="down">Подешевел</span></td></tr><tr><td>00103</td><td>Набор кружек, 4 шт.</td><td>1 120,00</td><td>1 120,00</td><td>0,00</td><td>0,00 %</td><td><span class="same">Без изменений</span></td></tr><tr><td>00104</td><td>Термос, 1 л</td><td>1 690,00</td><td>1 850,00</td><td>+160,00</td><td>+9,47 %</td><td><span class="up">Подорожал</span></td></tr><tr><td>00105</td><td>Кофемолка ручная</td><td>2 150,00</td><td>1 990,00</td><td>-160,00</td><td>-7,44 %</td><td><span class="down">Подешевел</span></td></tr><tr><td>00106</td><td>Банка для кофе, 500 мл</td><td>480,00</td><td>480,00</td><td>0,00</td><td>0,00 %</td><td><span class="same">Без изменений</span></td></tr><tr><td>00107</td><td>Фильтры бумажные, 50 шт.</td><td>260,00</td><td>—</td><td>—</td><td>—</td><td><span class="removed">Убран</span></td></tr><tr><td>00108</td><td>Весы кухонные</td><td>—</td><td>1 590,00</td><td>—</td><td>—</td><td><span class="added">Добавлен</span></td></tr></tbody></table></div>
+<p>Изменение рассчитано от старой цены. Прочерк означает, что данных для расчёта нет или старая цена равна нулю.</p>
+</section>
+<section><h2>Строки для проверки (3)</h2><div class="box"><table class="issues"><thead><tr><th scope="col">Артикул</th><th scope="col">Наименование</th><th scope="col">Прайс</th><th scope="col">Строка</th><th scope="col">Цена в файле</th><th scope="col">Что проверить</th></tr></thead><tbody><tr><td>00109</td><td>Ситечко для чая</td><td>Новый</td><td>9</td><td>245</td><td>Дубль артикула</td></tr><tr><td>00109</td><td>Ситечко для чая</td><td>Новый</td><td>11</td><td>260</td><td>Дубль артикула</td></tr><tr><td>00110</td><td>Поднос из бамбука</td><td>Новый</td><td>10</td><td>по запросу</td><td>Проверьте цену</td></tr></tbody></table></div>
+<p>Исправьте отмеченные строки в исходных файлах и повторите сверку. Все цены спорного артикула исключены из отчёта.</p></section>
+</main></body></html>

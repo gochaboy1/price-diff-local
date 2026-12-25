@@ -1,0 +1,9 @@
+.deps/
+.venv/
+__pycache__/
+*.py[cod]
+*.xlsx
+*.html
+!examples/old.xlsx
+!examples/new.xlsx
+!examples/report.html
