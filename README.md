@@ -1,5 +1,7 @@
 # Сверка прайсов по артикулам
 
+[English guide](README.en.md)
+
 Локальная утилита сравнивает два файла Excel и создаёт отчёт, который открывается в браузере. Видно, какие товары подорожали, подешевели, появились или исчезли из прайса. Обработка идёт на вашем компьютере.
 
 **Пример** · [Старый прайс](examples/old.xlsx) · [Новый прайс](examples/new.xlsx) · [Скачать HTML-отчёт](https://github.com/gochaboy1/price-diff-local/raw/refs/heads/main/examples/report.html)
